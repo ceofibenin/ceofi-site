@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formation : Les Bases en Informatique Générale</title>
+    <style>
+        /* Styles Généraux */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0056b3, #002d62);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Section Présentation */
+        .section-box {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #0056b3;
+            margin-bottom: 15px;
+            border-left: 4px solid #0056b3;
+            padding-left: 10px;
+            font-size: 1.4rem;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        ul li::before {
+            content: "✓";
+            color: #28a745;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Section Tarifs */
+        .pricing-table {
+            display: block;
+            margin-top: 15px;
+        }
+
+        .price-item {
+            background: #f1f8ff;
+            border: 1px solid #c8e1ff;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price-name {
+            font-weight: bold;
+            color: #002d62;
+        }
+
+        .price-amount {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: #28a745;
+        }
+
+        /* Zone d'action (Bouton FedaPay) */
+        .action-zone {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        /* Remplacer cette classe ou ce bouton par le widget FedaPay */
+        .fedapay-button {
+            display: inline-block;
+            background-color: #ff6b00; /* Couleur orange typique ou personnalisée */
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(255, 107, 0, 0.4);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .fedapay-button:hover {
+            background-color: #e05e00;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #666;
+            border-top: 1px solid #ddd;
+        }
+
+        .badge-benin {
+            background-color: #28a745;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Les Bases en Informatique Générale</h1>
+        <p>Une formation pratique et accessible pour maîtriser le numérique</p>
+    </header>
+
+    <div class="container">
+
+        <div class="section-box">
+            <h2>Au programme de la formation</h2>
+            <p style="margin-bottom: 15px;">Cette formation est conçue pour vous rendre totalement autonome sur un ordinateur. Elle se déroule entièrement au <strong>Bénin</strong> <span class="badge-benin">BJ</span>.</p>
+            <ul>
+                <li><strong>Généralités :</strong> Découverte de l'ordinateur, du système d'exploitation et de la gestion des fichiers.</li>
+                <li><strong>Microsoft Word :</strong> Saisie de texte, mise en page professionnelle de documents et de rapports.</li>
+                <li><strong>Microsoft Excel :</strong> Création de tableaux, gestion de listes, calculs essentiels et formules de base.</li>
+                <li><strong>Internet & Sécurité :</strong> Navigation sécurisée, recherche d'informations et gestion des e-mails.</li>
+            </ul>
+        </div>
+
+        <div class="section-box">
+            <h2>Investissement requis</h2>
+            <div class="pricing-table">
+                <div class="price-item">
+                    <span class="price-name">Frais d'inscription</span>
+                    <span class="price-amount">2 000 F CFA</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-name">Frais de formation + Attestation de fin</span>
+                    <span class="price-amount">15 000 F CFA</span>
+                </div>
+            </div>
+            <p style="font-size: 0.85rem; color: #666; margin-top: 10px; text-align: center;">
+                * Une attestation officielle vous sera délivrée après validation de la formation.
+            </p>
+        </div>
+
+        <div class="action-zone">
+            <h3>Prêt à booster vos compétences ?</h3>
+            <p style="margin-bottom: 20px; color: #555;">Inscrivez-vous dès maintenant et réglez vos frais via MTN Mobile Money ou Moov Money.</p>
+            
+            <button class="fedapay-button" id="pay-btn">S'inscrire et Payer</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Formation Informatique Générale. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
